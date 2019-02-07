@@ -12,11 +12,15 @@
 |3|What should be the weight of the robot?|As light as possible|Objective|
 |4|What distance should the robot move?|It should be able to move along the distance of the rope|Objective|
 |5|Should the robot be able to work with wire or wireless?|Wireless|Objective|
-|6|What should be the cost of the robot?|Within Rs.3000|Constraint|
-|7|What should be the minimum weight of the load carried by the robot?|50 gms|Constraint|
-|8|For how much time the robot should be able to work?|Minimum 3 hrs|Constraint|
-|9|Should the robot be able to sense the obstacles and notify user|Yes|Constraint|
+|6|How the robot should be controlled?|Through smart phone(controller)|Objective|
+|7|What should be the cost of the robot?|Within Rs.3000|Constraint|
+|8|What should be the minimum weight of the load carried by the robot?|50 gms|Constraint|
+|9|For how much time the robot should be able to work?|Minimum 3 hrs|Constraint|
+|10|Should the robot be able to sense the obstacles and notify user|Yes|Constraint|
 |10|What should be the dimensions of the machine?|4"*6"*4"|Constraint|
 |11|What are the tasks performed by the robot?|It should walk on the rope and carry some load|Function|
-|12|Should the robot be able to pick the load and carry to destination?|Yes|Function|
+|12|Should the robot be able to pick the load and carry to destination?|Yes,it should pick the load, place it and return back|Function|
+|13|Should the robot be able to sense the load?|Yes|Function|
+|14|After sensing obstacle,should the robot stop there or come back?|It should stop there and notify user|Function|
+
 
