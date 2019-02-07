@@ -40,7 +40,7 @@
 4. The robot should move fast and safely
 5. The robot should move throughout the distance of the rope back and forth
 
-# 1.2 Pairwise Comparison Chart(PCC)
+# Pairwise Comparison Chart(PCC)
 
 |Goals|Carry load|Controlling|Compact|Speed|Distance|Score|
 |-|-|-|-|-|-|-|
@@ -58,7 +58,21 @@
 5. Distance covered
 
 # Problem Definition Version 1.1
-Design a rope walking robot that can carry some payload,which is controlled through smart phone and the robot should be compact,move fast and safely and should move throughout the distance of the rope.
+Design a smart rope walking robot that can carry some payload,which is controlled through smart phone and the robot should be compact,move fast and safely and should move throughout the distance of the rope.
+
+# 1.3 Constraints
+1. Cost of the robot should be within Rs.3000
+2. The robot should work for minimum of 3 hrs
+3. The robot should carry minimum load of 50 gms
+4. The dimensions of the robot should be 4"*6"*4"
+5. The robot should sense the obstacles and notify user through smart phone
+
+# Problem Definition Version 1.2
+Design a smart rope walking robot that can carry some payload,which is controlled through smart phone and the robot should be compact,move fast and safely and should move throughout the distance of the rope.The cost of the robot should be within 3000,it should carry a minimum load of 50 gms and should work for minimum of 3 hours.The robot should be of the dimensions 4"*6"*4" and it should sense the obstacles and notify user through smart phone.
+
+
+
+
  
 
 
