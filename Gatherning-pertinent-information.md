@@ -97,6 +97,11 @@ A stepper motor or step motor or stepping motor is a brushless DC electric motor
 
 An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights,smartphones and electric cars.when a battery is supplying electric power,its positive terminal is the cathode and its negative terminal is anode.the terminal marked negative is the source of electrons that will flow through an external electric circuit to the positive terminal.when a battery is connected to the external electric load,a redox reaction converts high-energy reactants to lower-energy products,and the free-energy difference is delivered to the external circuit as electrical energy.historically the term battery specifically referred to a device composed of multiples cells,however the usage has evolved to include devices composed of a single cell.
 
+8.Channel relay:
+
+![figure 8](https://media2.picsearch.com/is?j5wFDTNHhS2khsXyoOnwqQTm49Zg2ATUPkhGIXbaWIE&height=341)
+
+A relay is an electrically operated switch.many relays use an electromagnet to mechanically operate a switch,but other operating principles are also used,such as solid-state relays.relays are use where it is necessary to control a circuit by a separate low-power signal,or where several circuits must be controlled by one signal.the first relays were used in long distance telegraph circuits as amplifiers:they repeated the signal coming in from one circuit and retransmitted it on another circuit.relays were used extensively in telephone exchanges and early computers to perform logical operations.
 references:
 
 https://youtu.be/t71fKz9pRvA (video 1)
