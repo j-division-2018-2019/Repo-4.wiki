@@ -40,6 +40,18 @@
 4. The robot should move fast and safely
 5. The robot should move throughout the distance of the rope back and forth
 
+# Pairwise Comparison Chart(PCC)
+
+|Goals|Carry load|Controlling|Compact|Speed|Distance|Score|
+|-|-|-|-|-|-|-|
+|**Carry load**|****|1|1|1|1|4|
+|**Contrlling**|0|****|1|1|1|3|
+|**Compact**|0|0|****|0|1|1|
+|**Speed**|0|0|1|****|0|1
+|**Distance**|0|0|0|1|****|1
+
+
+
 
 
 
