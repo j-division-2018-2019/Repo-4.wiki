@@ -102,7 +102,8 @@ An electric battery is a device consisting of one or more electrochemical cells 
 ![figure 8](https://media2.picsearch.com/is?j5wFDTNHhS2khsXyoOnwqQTm49Zg2ATUPkhGIXbaWIE&height=341)
 
 A relay is an electrically operated switch.many relays use an electromagnet to mechanically operate a switch,but other operating principles are also used,such as solid-state relays.relays are use where it is necessary to control a circuit by a separate low-power signal,or where several circuits must be controlled by one signal.the first relays were used in long distance telegraph circuits as amplifiers:they repeated the signal coming in from one circuit and retransmitted it on another circuit.relays were used extensively in telephone exchanges and early computers to perform logical operations.
-references:
+
+### references:
 
 https://youtu.be/t71fKz9pRvA (video 1)
 
