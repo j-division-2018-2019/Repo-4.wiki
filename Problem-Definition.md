@@ -23,4 +23,19 @@
 |13|Should the robot be able to sense the load?|Yes|Function|
 |14|After sensing obstacle,should the robot stop there or come back?|It should stop there and notify user|Function|
 
+# Observations and Requirements from Survey
+|Observations and from Lit.Survey|Requirements|
+|-|-|
+|Based on the tasks performed by the robot|The robot should sense,pick and place the load and return back|
+|Based on the sensing of the robot|The robot should sense the obstacles,after sensing it should notify user and stop there|
+|Based on the cost of the robot|The robot should be made within Rs.3000|
+|Based on the size and dimensions of the robot|The robot should be made small and compact|
+|Based on the speed with which the robot move|The robot should move fast and safely|
+|Based on controlling the machine|The robot should be controlled through smart phone|
+
+# List of Objectives
+
+
+
+
 
