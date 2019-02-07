@@ -103,6 +103,23 @@ An electric battery is a device consisting of one or more electrochemical cells 
 
 A relay is an electrically operated switch.many relays use an electromagnet to mechanically operate a switch,but other operating principles are also used,such as solid-state relays.relays are use where it is necessary to control a circuit by a separate low-power signal,or where several circuits must be controlled by one signal.the first relays were used in long distance telegraph circuits as amplifiers:they repeated the signal coming in from one circuit and retransmitted it on another circuit.relays were used extensively in telephone exchanges and early computers to perform logical operations.
 
+9.Potentiometer:
+
+![figure 9](https://media4.picsearch.com/is?YC1nUK93De90UlPcyUZ9vFMRcOM-2rYKDoxWdbPxvPw&height=240)
+
+
+A potentiometer is a three terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider,if only two terminals are used,one end and the wiper,it acts as a variable resistor or rheostat.they are commonly used to control electrical devies such as volume controls on audio equipment.potentiometers operated by a mechanism can be used as position transducers,for example in a joystick.potentiometers are rarely used to control significant power,since the power dissipated in the potentiometer would be comparable to the power in the controlled load.
+
+
+
+
+
+
+
+
+
+
+
 ### references:
 
 https://youtu.be/t71fKz9pRvA (video 1)
