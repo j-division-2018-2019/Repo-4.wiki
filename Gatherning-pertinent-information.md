@@ -7,7 +7,11 @@ Rope walking robot is a type of mobile robot.the path followed by the robot is t
 This robot is playing an important role to transfer the materialistic load from one end to another.it is designed for military application to enable them have surveillance capability,it is adopted for risky areas,during a rescue operation where the robot can be used to transport casualities,to pick and load operation in a factory.
 # DIY PROJECT
 
+## ROPE CLIMBING ROBOT
+
 https://i.ytimg.com/an_webp/LDC5t2SaqJ8/mqdefault_6s.webp?du=3000&sqp=CPzA8eIF&rs=AOn4CLDDA8iuuYiLWZzstOTv_zdXgiuXAg
+
+
 
 # SOME EXISTING SOLUTIONS TO OUR PROJECT
  
