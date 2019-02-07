@@ -122,7 +122,7 @@ An adapter is a device that converts attributes of one electrical device or syst
 
 ![figure 11](https://media5.picsearch.com/is?OV98Mb_j7TgiI3UPyp2f_AX_qp2gET6Aq21LVLIWy18&height=252)
 
-A resistor is a passive two-terminal electrical component that implement electrical resistance as a circuit element.in electronic circuits,resistors are used to reduce current flow,adjust signal levels,to divide voltages,bias active elements,and terminate transmission lies,among other users.high-power resistors that can dissipate many watts of electrical power as heat,may be used as part of motor controls,in power distribution systems,or as test loads for generators.fixed resistors have resistances that only change slightly with temperatures,time or operating voltage.variable resistors can be used to adjust circuit elements,or as sensing devices for heat,light,humidity,force,or chemical activity
+A resistor is a passive two-terminal electrical component that implement electrical resistance as a circuit element.in electronic circuits,resistors are used to reduce current flow,adjust signal levels,to divide voltages,bias active elements,and terminate transmission lies,among other users.high-power resistors that can dissipate many watts of electrical power as heat,may be used as part of motor controls,in power distribution systems,or as test loads for generators.fixed resistors have resistances that only change slightly with temperatures,time or operating voltage.variable resistors can be used to adjust circuit elements,or as sensing devices for heat,light,humidity,force,or chemical activity.
 
 
 
@@ -141,6 +141,8 @@ https://www.avishkaarbox.com/blogs/how-make-rope-car-robot/ (Robot car mechanism
 https://youtu.be/oWBw3l1KlPL (video 3)
 
 https://youtu.be/2_zgnF4lb2Y (video 4)
+
+https://en.m.wikipedia.org
 
 
 
