@@ -75,7 +75,7 @@ An IR Sensor is an electronic device,that emits in order to sense some aspects o
 4.DC Motor:
 ![figure 4](https://media1.picsearch.com/is?vSr1fIIyO6z9bXoqUMyeKuk-O7gisnsPFrT27hhwIMo&height=254)
 
-A DC Motor is any of a class of rotatory electrical macgines that converts direct current electrical energy into mechanical energy.the most common types rely on the forces produced by magnetic fields.nearly all types of DC motors have some internal mechanism,either electromagnetic or electronic,toperiodically change the direction of current flow in part of the motor.DC Motors were the first type widely used,since they could be powered existing direct current 
+A DC Motor is any of a class of rotatory electrical macgines that converts direct current electrical energy into mechanical energy.the most common types rely on the forces produced by magnetic fields.nearly all types of DC motors have some internal mechanism,either electromagnetic or electronic,toperiodically change the direction of current flow in part of the motor.DC Motors were the first type widely used,since they could be powered from existing direct current lighting power distribution systems.A DC Motor's speed can be controlled over a wide range,using either a variable supply voltagevor by changing the strength of current in its fields windngs.small DC Motors are used in tools,toys and appliances.the universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances.larger DC Motors are used in propulsion of electric vehicles,elevator and hoists,or in drives for steel rolling mills.the advent of power electronics has made replacement of DC motors with AC motors possible in many applications. 
 
 
 
