@@ -54,13 +54,18 @@ Components:-Rectangular frame,DC Motors,arduino,sensor,wheels.
 
 
 references:
-https://youtu.be/t71fKz9pRvA
 
-https://youtu.be/h0R1OUNKOWg
+https://youtu.be/t71fKz9pRvA (video 1)
 
-https://youtu.be/oWBw3l1KlPL
+https://www.sciencedirect.com/science/article/pii/S1877705812026100 (Piston mechanism)
 
-https://youtu.be/2_zgnF4lb2Y
+https://youtu.be/h0R1OUNKOWg (video 2)
+
+https://www.avishkaarbox.com/blogs/how-make-rope-car-robot/ (Robot car mechanism)
+
+https://youtu.be/oWBw3l1KlPL (video 3)
+
+https://youtu.be/2_zgnF4lb2Y (video 4)
 
 
 
