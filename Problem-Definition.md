@@ -62,13 +62,13 @@ Design a smart rope walking robot that can carry some payload,which is controlle
 
 # 1.2 Constraints
 1. Cost of the robot should be within Rs.3000
-2. The robot should work for minimum of 3 hrs
+2. The robot should work for minimum of 3 hrs at a time
 3. The robot should carry minimum load of 50 gms
 4. The dimensions of the robot should be 4"*6"*4"
 5. The robot should sense the obstacles and notify user through smart phone
 
 # Problem Definition Version 1.2
-Design a smart rope walking robot that can carry some payload,which is controlled through smart phone and the robot should be compact,move fast and safely and should move throughout the distance of the rope.The cost of the robot should be within 3000,it should carry a minimum load of 50 gms and should work for minimum of 3 hours.The robot should be of the dimensions 4"*6"*4" and it should sense the obstacles and notify user through smart phone.
+Design a smart rope walking robot that can carry some payload,which is controlled through smart phone and the robot should be compact,move fast and safely and should move throughout the distance of the rope.The cost of the robot should be within 3000,it should carry a minimum load of 50 gms and should work for minimum of 3 hours at a time.The robot should be of the dimensions 4"*6"*4" and it should sense the obstacles and notify user through smart phone.
 
 # 1.3 Functions
 1. The robot should sense the load,pick the load and place it in the destination
@@ -77,7 +77,7 @@ Design a smart rope walking robot that can carry some payload,which is controlle
 
 
 # Problem Definition Version 1.3
-Design a smart rope walking robot that can carry some payload,which is controlled through smart phone and the robot should be compact,move fast and safely and should move throughout the distance of the rope.The cost of the robot should be within 3000,it should carry a minimum load of 50 gms and should work for minimum of 3 hours.The robot should be of the dimensions 4"*6"*4".It should be able to sense the load,pick and place the load to its destination,after placing load it should return back.It should sense the obstacles,after sensing it has to stop there and notify the user through smart phone. 
+Design a smart rope walking robot that can carry some payload,which is controlled through smart phone and the robot should be compact,move fast and safely and should move throughout the distance of the rope.The cost of the robot should be within 3000,it should carry a minimum load of 50 gms and should work for minimum of 3 hours at a time.The robot should be of the dimensions 4"*6"*4".It should be able to sense the load,pick and place the load to its destination,after placing load it should return back.It should sense the obstacles,after sensing it has to stop there and notify the user through smart phone. 
 
 
 
