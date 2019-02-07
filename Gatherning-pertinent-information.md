@@ -11,6 +11,7 @@ This robot is playing an important role to transfer the materialistic load from 
 
 https://youtu.be/t71fKz9pRvA
 
+
 ![capture](https://user-images.githubusercontent.com/47101262/52395228-512ed300-2ad3-11e9-8198-40a9009bba32.PNG)
 
 The piston mechanism consists of crank,connecting rod and end bar.A DC Motor is connected with the crank to rotate it.When the crank is rotated,angular motion of the crank is converted into linear motion of the end bar and input torque from the DC Motor is transformed into linear force on the robot.In order for the linear motion to succeed,the end bar is attached to a slider,.as shown in fig.so that the slidder will guides the end to move in linear direction.then from the hrlp from the two clampers,the linear motion will be used to climb the rope.
@@ -52,10 +53,17 @@ https://youtu.be/2_zgnF4lb2Y
 Components:-Rectangular frame,DC Motors,arduino,sensor,wheels.
 
 
+references:
+https://youtu.be/t71fKz9pRvA
+
+https://youtu.be/h0R1OUNKOWg
+
+https://youtu.be/oWBw3l1KlPL
+
+https://youtu.be/2_zgnF4lb2Y
 
 
 
-components:-scrap pvc pipes,bicycle spokes,360 degree rotational servo motor.
 
 
  
