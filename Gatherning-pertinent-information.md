@@ -118,7 +118,11 @@ A potentiometer is a three terminal resistor with a sliding or rotating contact 
 An adapter is a device that converts attributes of one electrical device or system to those of an otherwise incompatible device or system.some modify power or signal attributes,while others merely adapt the physical form of one electrical connector to another.
 
 
+11.Resistor box:
 
+![figure 11](https://media5.picsearch.com/is?OV98Mb_j7TgiI3UPyp2f_AX_qp2gET6Aq21LVLIWy18&height=252)
+
+A resistor is a passive two-terminal electrical component that implement electrical resistance as a circuit element.in electronic circuits,resistors are used to reduce current flow,adjust signal levels,to divide voltages,bias active elements,and terminate transmission lies,among other users.high-power resistors that can dissipate many watts of electrical power as heat,may be used as part of motor controls,in power distribution systems,or as test loads for generators.fixed resistors have resistances that only change slightly with temperatures,time or operating voltage.variable resistors can be used to adjust circuit elements,or as sensing devices for heat,light,humidity,force,or chemical activity
 
 
 
