@@ -10,7 +10,7 @@
 |1|What should be the size of the robot?|Small|Objective|
 |2|What is the speed with which the robot should move?|As fast as possible|Objective|
 |3|What should be the weight of the robot?|As light as possible|Objective|
-|4|What distance should the robot move?|It should be able to move along the distance of the rope|Objective|
+|4|What distance should the robot move?|It should be able to move throughout the distance of the rope|Objective|
 |5|Should the robot be able to work with wire or wireless?|Wireless|Objective|
 |6|How the robot should be controlled?|Through smart phone(controller)|Objective|
 |7|What should be the cost of the robot?|Within Rs.3000|Constraint|
@@ -34,6 +34,11 @@
 |Based on controlling the machine|The robot should be controlled through smart phone|
 
 # List of Objectives
+1. The robot should walk on the rope and carry payload
+2. The robot should be made compact i.e,it should of small size and light weight
+3. The robot should be controlled through smart phone
+4. The robot should move fast and safely
+5. The robot should move throughout the distance of the rope back and forth
 
 
 
