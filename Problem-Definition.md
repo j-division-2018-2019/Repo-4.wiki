@@ -1,0 +1,22 @@
+# Phase 1:PROBLEM DEFINITION
+
+1. Need Statement: Rope Walking Robot
+2. Designers: Goutam,Naazmin,Adarsh,Soubhagyavathi
+3. Client: Mr. Sanjeev Kavale
+4. Users: Factories or industries,defense people
+
+|Sl.No|Questions|Answers|Helps the designer to identify|
+|-|-|-|-|
+|1|What should be the size of the robot?|Small|Objective|
+|2|What is the speed with which the robot should move?|As fast as possible|Objective|
+|3|What should be the weight of the robot?|As light as possible|Objective|
+|4|What distance should the robot move?|It should be able to move along the distance of the rope|Objective|
+|5|Should the robot be able to work with wire or wireless?|Wireless|Objective|
+|6|What should be the cost of the robot?|Within Rs.3000|Constraint|
+|7|What should be the minimum weight of the load carried by the robot?|50 gms|Constraint|
+|8|For how much time the robot should be able to work?|Minimum 3 hrs|Constraint|
+|9|Should the robot be able to sense the obstacles and notify user|Yes|Constraint|
+|10|What should be the dimensions of the machine?|4"*6"*4"|Constraint|
+|11|What are the tasks performed by the robot?|It should walk on the rope and carry some load|Function|
+|12|Should the robot be able to pick the load and carry to destination?|Yes|Function|
+
