@@ -111,7 +111,11 @@ A relay is an electrically operated switch.many relays use an electromagnet to m
 A potentiometer is a three terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider,if only two terminals are used,one end and the wiper,it acts as a variable resistor or rheostat.they are commonly used to control electrical devies such as volume controls on audio equipment.potentiometers operated by a mechanism can be used as position transducers,for example in a joystick.potentiometers are rarely used to control significant power,since the power dissipated in the potentiometer would be comparable to the power in the controlled load.
 
 
+10.Adapter:
 
+![figure 10](https://media1.picsearch.com/is?PAWE3U6Zxtr5egR3PU4UnOgfY7CAszeX-MK20IlK0Qo&height=341)
+
+An adapter is a device that converts attributes of one electrical device or system to those of an otherwise incompatible device or system.some modify power or signal attributes,while others merely adapt the physical form of one electrical connector to another.
 
 
 
