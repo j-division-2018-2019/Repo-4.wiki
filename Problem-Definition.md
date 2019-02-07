@@ -33,14 +33,14 @@
 |Based on the speed with which the robot move|The robot should move fast and safely|
 |Based on controlling the machine|The robot should be controlled through smart phone|
 
-# List of Objectives
+# 1.1 List of Objectives
 1. The robot should walk on the rope and carry payload
 2. The robot should be made compact i.e,it should of small size and light weight
 3. The robot should be controlled through smart phone
 4. The robot should move fast and safely
 5. The robot should move throughout the distance of the rope back and forth
 
-# Pairwise Comparison Chart(PCC)
+# 1.2 Pairwise Comparison Chart(PCC)
 
 |Goals|Carry load|Controlling|Compact|Speed|Distance|Score|
 |-|-|-|-|-|-|-|
@@ -49,6 +49,20 @@
 |**Compact**|0|0|****|0|1|1|
 |**Speed**|0|0|1|****|0|1
 |**Distance**|0|0|0|1|****|1
+
+## Objectives in decreasing order of PCC score
+1. Carrying load
+2. Controlling the robot
+3. Compact 
+4. Speed
+5. Distance covered
+
+# Problem Definition Version 1.1
+Design a rope walking robot that can carry some payload,which is controlled through smart phone and the robot should be compact,move fast and safely and should move throughout the distance of the rope.
+ 
+
+
+
 
 
 
