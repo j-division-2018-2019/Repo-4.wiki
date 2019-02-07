@@ -1,0 +1,60 @@
+     
+# NEED STATEMENT
+There is a need of a smart machine which can move on rope and carry some payload.
+# INTRODUCTION TO THE PROJECT
+Rope walking robot is a type of mobile robot.the path followed by the robot is through a rope,it clutches on the rope through it's limbs and walks throughout the lenght of the rope by carrying some payload.
+
+This robot is playing an important role to transfer the materialistic load from one end to another.it is designed for military application to enable them have surveillance capability,it is adopted for risky areas,during a rescue operation where the robot can be used to transport casualities,to pick and load operation in a factory.
+# SOME EXISTING SOLUTIONS TO OUR PROJECT
+ 
+## 1)Piston mechanism based rope walking robot:-
+
+https://youtu.be/t71fKz9pRvA
+
+The piston mechanism consists of crank,connecting rod and end bar.A DC Motor is connected with the crank to rotate it.When the crank is rotated,angular motion of the crank is converted into linear motion of the end bar and input torque from the DC Motor is transformed into linear force on the robot.In order for the linear motion to succeed,the end bar is attached to a slider,.as shown in fig.so that the slidder will guides the end to move in linear direction.then from the hrlp from the two clampers,the linear motion will be used to climb the rope.
+
+components:
+
+1.DC Motors
+
+2.Motor clamps
+
+3.Servo motors
+
+4.Switches,Wires,Screws
+
+5.Thin metal rods
+
+6.Battery
+
+7.Sensors
+
+8.Micro controller PIC16F877A
+
+## 2)The rope car robot:-
+
+https://youtu.be/h0R1OUNKOWg
+
+The car robot consists of a platform which is made with the help of 2 short rectangular plates and L angles. both the plates are added with the help of flexible strips.using the plate make L shape with the help of one L angle and a square plate.Add a motor in the center hole of second row of the square plate.now add a filler and wheel to the motor and lock it with the shaft stopper,make one more L shape as the last was made.now fix both the L shape on the top of the platform and make sure both the wheels are alinged.now add one-one IR sensor on the both sides of platform alinged with the wheel.do wiring and connect the brain to the robot.
+
+## 3)Rope traversing robot:-
+
+https://youtu.be/oWBw3l1KlPL
+
+Rope traversing is meant to make an "AUTONOMOUS ROPE TRAVERSING"bot.In mechanical part we have used "rack and pinion"mechanism for translation of the bot while "Lead screw"as gripping mechanism.we have used high torque DC Motor to serve our purpose.in electronic part we have used arduino,motor drivers and current sensors,to make it an autonomous one so that it can adjust its gripper according to diameter of rope. 
+
+## 4)Rope walker robot:-
+
+https://youtu.be/2_zgnF4lb2Y
+
+Components:-Rectangular frame,DC Motors,arduino,sensor,wheels.
+
+
+
+
+
+components:-scrap pvc pipes,bicycle spokes,360 degree rotational servo motor.
+
+
+ 
+  
