@@ -64,7 +64,8 @@ Arduino is an open source hardware and software company,project and user communi
 
 ![figure 2](https://media3.picsearch.com/is?QsqVdpA-A-6-IaLBeD3gVJpTaj6SM7HpqjyJHXPgVPQ&height=269) 
 
-A Servo
+A Servomotor is a rotatory actuator or linear actuator that allows for precise control of angular or linear position,velocity and acceleration.it consists of a suitable motor coupled to a sensor for position feedback.it also requires a relatively sophisticated controller,often a dedicated module designed specifically for use with servomotors.these are not specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed loop control system.
+
 
 
 
