@@ -81,7 +81,16 @@ A DC Motor is any of a class of rotatory electrical machines that converts direc
 5.Breadboard:
 
 ![figure 5](https://media1.picsearch.com/is?vI2QzUGZhGM92gDM89D8SnIq7vi2ZjS5Y9fimlp5Oik&height=247)
+
 A breadboard is a construction base for prototyping of electronics.originally it was literally a bread board,a polished piece of wood used for slicing bread,the solderless breadboard became available and nowadays the term breadboard is commonly used to refer to these.the solderless breadboard does not require soldering,it is reusable.this makes it easy to use for creating temporary prototypes and experimenting with circuit design.for this reason solderless breadboard are also popular with students and in technological education.older breadboard does not have these kind of property.a stripboard and similar prototyping printed circuit boards,which are used to build semi-permanent soldered prototypes or one-offs,cannot easily be reused.a variety of electronic systems may be prototyped by using breadboards,from small analog and digital circuits to complete central processing units(CPUs).
+
+6.Stepper motor:
+
+![figure 6](https://media3.picsearch.com/is?KCTZvjW_q-cOThO0LGO6R0D7RgVvvJhnw7XCFvoqZt4&height=227)
+
+A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into number of equal steps.the motor's position can then be commanded to move and hold at one these steps without any position sensor for feedback,as long s the motor is carefully sized to the application in respect to torque and speed.switched reluctance motors are very large stepping motors with a reduced pole count,and generally are closed-loop commutated.
+
+
 
 
 references:
