@@ -5,6 +5,10 @@ There is a need of a smart machine which can move on rope and carry some payload
 Rope walking robot is a type of mobile robot.the path followed by the robot is through a rope,it clutches on the rope through it's limbs and walks throughout the lenght of the rope by carrying some payload.
 
 This robot is playing an important role to transfer the materialistic load from one end to another.it is designed for military application to enable them have surveillance capability,it is adopted for risky areas,during a rescue operation where the robot can be used to transport casualities,to pick and load operation in a factory.
+# DIY PROJECT
+
+https://i.ytimg.com/an_webp/LDC5t2SaqJ8/mqdefault_6s.webp?du=3000&sqp=CPzA8eIF&rs=AOn4CLDDA8iuuYiLWZzstOTv_zdXgiuXAg
+
 # SOME EXISTING SOLUTIONS TO OUR PROJECT
  
 ## 1)Piston mechanism based rope walking robot:-
@@ -124,6 +128,23 @@ An adapter is a device that converts attributes of one electrical device or syst
 
 A resistor is a passive two-terminal electrical component that implement electrical resistance as a circuit element.in electronic circuits,resistors are used to reduce current flow,adjust signal levels,to divide voltages,bias active elements,and terminate transmission lies,among other users.high-power resistors that can dissipate many watts of electrical power as heat,may be used as part of motor controls,in power distribution systems,or as test loads for generators.fixed resistors have resistances that only change slightly with temperatures,time or operating voltage.variable resistors can be used to adjust circuit elements,or as sensing devices for heat,light,humidity,force,or chemical activity.
 
+# COST ESTIMATION OF THE COMPONENTS
+
+|Sl.no|Items|Price|
+|--|---------|-------|
+|1.|IR Sensor|Rs.60/-|
+|2.|POT 10K|Rs.8/-|
+|3.|Wire stripper|Rs.55/-|
+|4.|1/22 Wire packet|Rs.35/-|
+|5.|LED 5mm|Rs.20/-|
+|6.|SG-90 Servo|Rs.170/-|
+|7.|Jumper wire|Rs.60/-|
+|8.|7805 IC|Rs.15/-|
+|9.|All in one resistor box1/4w|Rs.35/-|
+|10.|Arduino uno+cable|Rs.470/-|
+|11.|DC Motor|Rs.170/-|
+|12.|Breadboard|Rs.90/-|
+|13.|2 channel relay|Rs.190|
 
 
 
