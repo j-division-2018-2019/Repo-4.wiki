@@ -142,7 +142,27 @@ https://youtu.be/oWBw3l1KlPL (video 3)
 
 https://youtu.be/2_zgnF4lb2Y (video 4)
 
-https://en.m.wikipedia.org
+https://en.m.wikipedia.org/wiki/arduino_uno
+
+https://en.wikipedia.org/wiki/Servomotor
+
+https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
+
+https://en.wikipedia.org/wiki/DC_motor
+
+https://en.wikipedia.org/wiki/Breadboard
+
+https://en.wikipedia.org/wiki/Stepper_motor
+
+https://en.wikipedia.org/wiki/Electric_battery
+
+https://en.wikipedia.org/wiki/Relay
+
+https://en.wikipedia.org/wiki/Potentiometer
+
+https://en.wikipedia.org/wiki/Adapter
+
+https://en.wikipedia.org/wiki/Resistor
 
 
 
