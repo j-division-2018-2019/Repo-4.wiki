@@ -67,10 +67,15 @@ Arduino is an open source hardware and software company,project and user communi
 A Servomotor is a rotatory actuator or linear actuator that allows for precise control of angular or linear position,velocity and acceleration.it consists of a suitable motor coupled to a sensor for position feedback.it also requires a relatively sophisticated controller,often a dedicated module designed specifically for use with servomotors.these are not specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed loop control system.
 
 3.IR Sensor:
+
 ![figure 3](https://media1.picsearch.com/is?stB8MkIw4gsBXl_SWA5M_AXcYnbEFKbY7U0Wzi8Bps0&height=255)
 
 An IR Sensor is an electronic device,that emits in order to sense some aspects of the surroundings.An IR Sensor can measure the heat of an object as well as detects the motion.these types of sensors measure only infrared radiation,rather than emitting it,that is called as a passive IR Sensor.usually in the infrared spectrum,all the objects radiate some form of thermal radiations.these types of radiations are invisibleto our eyes,that can be detected by an infrare sensor.the emitter is simply an IR LED(Light emitting diode) and the detector is simply an IR photodiode which is sensitive to IR Light of same wavelengh as that emitted by the IR LED.when IR light falls on the photodiode,the resistances and these output voltages,change in proportion to the magnitude of the IR light received.
 
+4.DC Motor:
+![figure 4](https://media1.picsearch.com/is?vSr1fIIyO6z9bXoqUMyeKuk-O7gisnsPFrT27hhwIMo&height=254)
+
+A DC Motor is any of a class of rotatory electrical macgines that converts direct current electrical energy into mechanical energy.the most common types rely on the forces produced by magnetic fields.nearly all types of DC motors have some internal mechanism,either electromagnetic or electronic,toperiodically change the direction of current flow in part of the motor.DC Motors were the first type widely used,since they could be powered existing direct current 
 
 
 
