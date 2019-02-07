@@ -50,7 +50,22 @@ Rope traversing is meant to make an "AUTONOMOUS ROPE TRAVERSING"bot.In mechanica
 
 https://youtu.be/2_zgnF4lb2Y
 
+The walker robot mechanism is the basic mechanism used in tranferring raw materials,it consists of sensors which works by sensing the hand of the person operating it and stops by sensing the hand itself,it moves continously for about 7 minutes
+ 
 Components:-Rectangular frame,DC Motors,arduino,sensor,wheels.
+# COMPONENTS USED
+1.Arduino uno:
+
+![figure 1](https://media3.picsearch.com/is?zQZvTijOPqDe9UDGatx3uVygNRvg5F8i2-VZKp_xTIc&height=196)
+
+Arduino is an open source hardware and software company,project and user community that designs and manufactures single board microcontroller kits for building digital devices and interactive objects that can sense and control both physically and digitally.arduino boards designs use a variety of microprocessors and controllers.the boards are equipped with sets of digital and analog input/output(I/O)pins that may be interfaced to various expansion boards or breadboards(shields)and other circuits.the boards feature serial communications interfaces,including Universal Serial Bus(USB)on some models,which are also used for loading programs from personal computers.the microcontrollers are typically programmed using a dialect of features from the programming languages C and C++.In addition to using traditional compiler toolchains,the arduino project provides an integrated development environment(IDE)based on the processing language project.
+
+2. Servo motors:
+
+![figure 2](https://media3.picsearch.com/is?QsqVdpA-A-6-IaLBeD3gVJpTaj6SM7HpqjyJHXPgVPQ&height=269) 
+
+A Servo
+
 
 
 references:
