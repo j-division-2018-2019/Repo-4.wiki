@@ -91,7 +91,11 @@ A breadboard is a construction base for prototyping of electronics.originally it
 A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into number of equal steps.the motor's position can then be commanded to move and hold at one these steps without any position sensor for feedback,as long s the motor is carefully sized to the application in respect to torque and speed.switched reluctance motors are very large stepping motors with a reduced pole count,and generally are closed-loop commutated.
 
 
+7.Battery:
 
+![figure 7](https://media2.picsearch.com/is?3cneRc2YgIQgBHfCsN_ZA7dbv3xFOlJOAl4P6bC9Z4c&height=216)
+
+An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights,smartphones and electric cars.when a battery is supplying electric power,its positive terminal is the cathode and its negative terminal is anode.the terminal marked negative is the source of electrons that will flow through an external electric circuit to the positive terminal.when a battery is connected to the external electric load,a redox reaction converts high-energy reactants to lower-energy products,and the free-energy difference is delivered to the external circuit as electrical energy.historically the term battery specifically referred to a device composed of multiples cells,however the usage has evolved to include devices composed of a single cell.
 
 references:
 
