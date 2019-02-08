@@ -39,7 +39,7 @@ components:
 
 7.Sensors
 
-8.Micro controller PIC16F877A
+8.Micro controller
 
 ## 2)The rope car robot:-
 
