@@ -51,7 +51,7 @@ The car robot consists of a platform which is made with the help of 2 short rect
 
 https://youtu.be/oWBw3l1KlPL
 
-Rope traversing is meant to make an "AUTONOMOUS ROPE TRAVERSING"bot.In mechanical part we have used "rack and pinion"mechanism for translation of the bot while "Lead screw"as gripping mechanism.They have used high torque DC Motor to serve our purpose.in electronic part we have used arduino,motor drivers and current sensors,to make it an autonomous one so that it can adjust its gripper according to diameter of rope. 
+Rope traversing is meant to make an "AUTONOMOUS ROPE TRAVERSING"bot.In mechanical part we have used "rack and pinion"mechanism for translation of the bot while "Lead screw"as gripping mechanism.They have used high torque DC Motor to serve our purpose.in electronic part they have used arduino, motor drivers and current sensors,to make it an autonomous one so that it can adjust its gripper according to diameter of rope. 
 
 ## 4)Rope walker robot:-
 
