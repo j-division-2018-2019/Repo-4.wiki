@@ -1,6 +1,6 @@
 # Phase 1:PROBLEM DEFINITION
 
-1. Need Statement: Rope Walking Robot
+1. Need Statement: Smart Rope Walking Robot
 2. Designers: Goutam,Naazmin,Adarsh,Soubhagyavathi
 3. Client: Mr. Sanjeev Kavale
 4. Users: Factories or industries,defense people
