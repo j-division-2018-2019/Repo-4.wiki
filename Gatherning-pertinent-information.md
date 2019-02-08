@@ -155,6 +155,8 @@ A resistor is a passive two-terminal electrical component that implement electri
 
 ### references:
 
+https://i.ytimg.com/an_webp/LDC5t2SaqJ8/mqdefault_6s.webp?du=3000&sqp=CPzA8eIF&rs=AOn4CLDDA8iuuYiLWZzstOTv_zdXgiuXAg
+
 https://youtu.be/t71fKz9pRvA (video 1)
 
 https://www.sciencedirect.com/science/article/pii/S1877705812026100 (Piston mechanism)
