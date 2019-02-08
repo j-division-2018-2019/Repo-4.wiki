@@ -7,16 +7,16 @@
 
 |Sl.No|Questions|Answers|Helps the designer to identify|
 |-|-|-|-|
-|1|Where the robot be used?| |Objective|
+|1|Where the robot is being used?| |Objective|
 |2|What should be the size of the robot?|Small|Objective|
 |3|What is the speed with which the robot should move?|As fast as possible|Objective|
 |4|What should be the weight of the robot?|As light as possible|Objective|
 |5|Should the robot be able to work with wire or wireless?|Wireless|Objective|
-|6|How the robot should be controlled?|Through smart controller|Objective|
+|6|How the robot should be controlled?|Through smart controller|Constraint|
 |7|What should be the cost of the robot?|Within Rs.3000|Constraint|
 |8|What should be the minimum weight of the load carried by the robot?|50 gms|Constraint|
 |9|For how much time the robot should be able to work?|Minimum 3 hrs|Constraint|
-|10|Should the robot be able to sense the obstacles and notify user|Yes|Constraint|
+|10|Should the robot be able to sense the obstacles and notify user|Yes|Function|
 |11|What should be the dimensions of the machine?|4"*6"*4"|Constraint|
 |12|What are the tasks performed by the robot?|It should walk on the rope and carry some load|Function|
 |13|Should the robot be able to pick the load and carry to destination?|Yes,it should pick the load, place it and return back|Function|
@@ -32,19 +32,18 @@
 |Based on other features of the robot|The robot can be controlled by the user|
 
 # 1.1 List of Objectives
-1. The robot should walk on the rope and carry payload
-2. The robot should be made compact i.e,it should of small size and light weight
-3. The robot should be controlled through smart phone
-4. The robot should move fast and safely
-5. The robot should move throughout the distance of the rope back and forth
+1. The robot should be made compact i.e,it should be of small size and light weight
+2. The robot should be worked with wireless method
+3. The robot should move as fast as possible
+4. The robot should be safe to use
 
 # Pairwise Comparison Chart(PCC)
 
-|Goals|Carry load|Controlling|Compact|Speed|Distance|Score|
+|Goals|Compact|Speed|Safety|Wireless|Score|
 |-|-|-|-|-|-|
 |**Compact**|****|1|0|1|2|
 |**Speed**|0|****|1|1|2|
-|**Safety**|0|0|****|1||1
+|**Safety**|0|0|****|1|1|
 |**Wireless**|0|0|0|0|0|
 
 ## Objectives in decreasing order of PCC score
@@ -54,7 +53,7 @@
 4. Wireless
 
 # Problem Definition Version 1.1
-Design a smart rope walking robot that can carry some payload,which is controlled through smart phone and the robot should be compact,move fast and safely and should move throughout the distance of the rope.
+Design a smart rope walking robot,which is compact,move fast as possible and safe to use and should work by wireless
 
 # 1.2 Constraints
 1. Cost of the robot should be within Rs.3000
@@ -65,7 +64,7 @@ Design a smart rope walking robot that can carry some payload,which is controlle
 6. The robot should notify the user through smart control
 
 # Problem Definition Version 1.2
-Design a smart rope walking robot that can carry some payload,which is controlled through smart phone and the robot should be compact,move fast and safely and should move throughout the distance of the rope.The cost of the robot should be within 3000,it should carry a minimum load of 50 gms and should work for minimum of 3 hours at a time.The robot should be of the dimensions 4"*6"*4" and it should sense the obstacles and notify user through smart phone.
+Design a smart rope walking robot,which is compact,move fast as possible and safe to use and should work by wireless.The cost of the robot should be within 3000,it should carry a minimum load of 50 gms and should work for minimum of 3 hours at a time.The robot should be of the dimensions 4"*6"*4",it should walk through out distance of the rope to and fro and it should sense the obstacles and notify user through smart control.
 
 # 1.3 Functions
 1. The robot should sense the load,pick the load and place it in the destination
@@ -74,7 +73,7 @@ Design a smart rope walking robot that can carry some payload,which is controlle
 
 
 # Problem Definition Version 1.3
-Design a smart rope walking robot that can carry some payload,which is controlled through smart phone and the robot should be compact,move fast and safely and should move throughout the distance of the rope.The cost of the robot should be within 3000,it should carry a minimum load of 50 gms and should work for minimum of 3 hours at a time.The robot should be of the dimensions 4"*6"*4".It should be able to sense the load,pick and place the load to its destination,after placing load it should return back.It should sense the obstacles,after sensing it has to stop there and notify the user through smart phone. 
+Design a smart rope walking robot,which is compact,move fast as possible and safe to use and should work by wireless.The cost of the robot should be within 3000,it should carry a minimum load of 50 gms and should work for minimum of 3 hours at a time.The robot should be of the dimensions 4"*6"*4",it should walk through out distance of the rope to and fro.It should be able to sense the load,pick and place the load to its destination,after placing load it should return back.It should sense the obstacles,after sensing it has to stop there and notify the user through smart control. 
 
 
 
