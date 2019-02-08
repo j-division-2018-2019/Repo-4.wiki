@@ -17,11 +17,11 @@
 |8|What should be the minimum weight of the load carried by the robot?|50 gms|Constraint|
 |9|For how much time the robot should be able to work?|Minimum 3 hrs|Constraint|
 |10|Should the robot be able to sense the obstacles and notify user|Yes|Constraint|
-|10|What should be the dimensions of the machine?|4"*6"*4"|Constraint|
-|11|What are the tasks performed by the robot?|It should walk on the rope and carry some load|Function|
-|12|Should the robot be able to pick the load and carry to destination?|Yes,it should pick the load, place it and return back|Function|
-|13|Should the robot be able to sense the load?|Yes|Function|
-|14|After sensing obstacle,should the robot stop there or come back?|It should stop there and notify user|Function|
+|11|What should be the dimensions of the machine?|4"*6"*4"|Constraint|
+|12|What are the tasks performed by the robot?|It should walk on the rope and carry some load|Function|
+|13|Should the robot be able to pick the load and carry to destination?|Yes,it should pick the load, place it and return back|Function|
+|14|Should the robot be able to sense the load?|Yes|Function|
+|15|After sensing obstacle,should the robot stop there or come back?|It should stop there and notify user|Function|
 
 # Observations and Requirements from Survey
 |Observations and from Lit.Survey|Requirements|
