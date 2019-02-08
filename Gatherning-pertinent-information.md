@@ -9,8 +9,7 @@ This robot is playing an important role to transfer the materialistic load from 
 
 ## ROPE CLIMBING ROBOT
 
-https://i.ytimg.com/an_webp/LDC5t2SaqJ8/mqdefault_6s.webp?du=3000&sqp=CPzA8eIF&rs=AOn4CLDDA8iuuYiLWZzstOTv_zdXgiuXAg
-
+https://youtu.be/LDC5t2SaqJ8
 
 
 # SOME EXISTING SOLUTIONS TO OUR PROJECT
@@ -155,7 +154,7 @@ A resistor is a passive two-terminal electrical component that implement electri
 
 ### references:
 
-https://i.ytimg.com/an_webp/LDC5t2SaqJ8/mqdefault_6s.webp?du=3000&sqp=CPzA8eIF&rs=AOn4CLDDA8iuuYiLWZzstOTv_zdXgiuXAg
+https://youtu.be/LDC5t2SaqJ8
 
 https://youtu.be/t71fKz9pRvA (video 1)
 
