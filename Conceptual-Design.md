@@ -1,14 +1,19 @@
-# Conceptual design
+#  Conceptual design
 
 ## main functions of the system
-1.sensing of load.
 
-2.picking of load.
+1.User input and storage.
 
-3.load transport on rope.
+2.Carrying load on rope.
 
-4.balancing on rope.
+3.Detection of obstacles.
 
-5.detection of obstacles if any.
+4.Placing the load.
 
-6.placing load at the destination.
+**User interaction-system behaviour table**
+
+**1.Input and storage**
+
+|User interaction|System Behaviour|
+|-|-|
+
