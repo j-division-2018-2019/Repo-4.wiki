@@ -16,4 +16,5 @@
 
 |User interaction|System Behaviour|
 |-|-|
-
+|Turns on|machine turns on|
+|        |
