@@ -56,6 +56,11 @@
 |user input|returns back|
 |turns off|machine turns off|
 
+## Functional Tree
+
+![screenshot 1](https://user-images.githubusercontent.com/47116103/52967329-c487ed00-33cf-11e9-9b62-e0ad0c022b36.png)
+
+
 ## Glass Box Representation
 
 ![glass box](https://user-images.githubusercontent.com/47101262/52964343-13318900-33c8-11e9-9fc6-c41c38b429fa.PNG)
