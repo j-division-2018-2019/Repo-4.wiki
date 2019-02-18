@@ -1,5 +1,10 @@
 #  Conceptual design
 
+## Black Box Representation
+
+![black box](https://user-images.githubusercontent.com/47101262/52963989-41fb2f80-33c7-11e9-91d6-975b52137d3b.PNG)
+
+
 ## main functions of the system
 
 1.User input and storage.
