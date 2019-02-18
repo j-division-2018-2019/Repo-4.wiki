@@ -12,9 +12,15 @@
 
 **User interaction-system behaviour table**
 
-**1.Input and storage**
+**1.Input and storage:-**
 
 |User interaction|System Behaviour|
 |-|-|
 |Turns on|machine turns on|
-|        |
+|load info|receives the data|
+|         |accepts the data|
+|         |verify the data|
+|         |sense the load|
+
+
+****2.Carrying:-
