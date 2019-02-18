@@ -50,3 +50,15 @@
 |          |notify user|
 |user input|returns back|
 |turns off|machine turns off|
+
+## Morphological Chart:-
+
+|Sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|-|-|-|-|-|-|
+|1.|Energy input|Battery|Power supply|Solar panel used battery|    |
+|2.|Sensing|IR Sensor|Microwave radar sensor|PIR|Ultrasonic sensor|
+|3.|Accepting signal|Bluetooth|Wi-fi|Arduino|          |
+|4.|Picking and Placing|Robotic gripper|Hook|       |
+|5.|Controlling|Mobile|Laptop|Remote|
+|6.|Movement|Gear mechanism|Piston mechanism|Belt drive mechanism|
+|7.|Indication for process completion|LED|Buzzer|Vibrate|
