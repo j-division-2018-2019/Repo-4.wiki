@@ -56,6 +56,12 @@
 |user input|returns back|
 |turns off|machine turns off|
 
+## Glass Box Representation
+
+![glass box](https://user-images.githubusercontent.com/47101262/52964343-13318900-33c8-11e9-9fc6-c41c38b429fa.PNG)
+
+
+
 ## Morphological Chart:-
 
 |Sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
