@@ -12,7 +12,7 @@
 
 **User interaction-system behaviour table**
 
-**1.Input and storage:-**
+**1.Input system:-**
 
 |User interaction|System Behaviour|
 |-|-|
