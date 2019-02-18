@@ -23,4 +23,30 @@
 |         |sense the load|
 
 
-****2.Carrying:-
+**2.Carrying:-**
+
+|User interaction|System Behaviour|
+|-|-|
+|        |pick the load|
+|        |store the load|
+|        |carry the load|
+
+**3.Detection of obstacles:-**
+
+|User interaction|System behaviour|
+|-|-|
+|         |if obstacle is present|
+|         |stop working|
+|         |notify user|
+|user input|         |
+|          |obstacle is absent|
+|          |reach destination|
+
+**4.Placing:-**
+
+|User interaction|System behaviour|
+|-|-|
+|          |place load|
+|          |notify user|
+|user input|returns back|
+|turns off|machine turns off|
