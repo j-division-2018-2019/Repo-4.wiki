@@ -15,7 +15,7 @@
 
 4.Placing the load.
 
-**User interaction-system behaviour table**
+## User interaction-system behaviour table
 
 **1.Input system:-**
 
