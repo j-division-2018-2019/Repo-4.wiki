@@ -29,27 +29,28 @@
 2. The robot should be of light weight
 3. The robot should move as fast as possible
 4. The robot should be safe to use
-5. The robot should be user friendly
+
 
 # Pairwise Comparison Chart(PCC)
 
-|Goals|Compact|Speed|Safety|Light weight|User friendly|Score|
-|-|-|-|-|-|-|-|
-|**Compact**|****|1|0|1|1|3|
-|**Speed**|0|****|1|0|1|2|
-|**Safety**|1|0|****|0|1|2|
-|**Light weight**|0|1|1|****|0|2|
-|**User Friendly**|0|0|0|1|****|1|
+|Goals|Compact|Speed|Safety|Light weight|Score|
+|-|-|-|-|-|-|
+|**Compact**|****|1|0|1|2|
+|**Speed**|0|****|1|0|1|
+|**Safety**|1|0|****|0|1|
+|**Light weight**|0|1|1|****|2|
+
 
 ## Objectives in decreasing order of PCC score
 1. Compact 
-2. Speed
-3. Safety
-4. Light Weight
-5. User Friendly
+2. Light Weight
+3. Speed
+4. Safety
+
+
 
 # Problem Definition Version 1.1
-Design a smart rope walking robot,which should be compact,move fast as possible,safe to use,should be of light weight and user friendly.
+Design a smart rope walking robot,which should be compact,move fast as possible,safe to use,should be of light weight.
 
 # 1.2 Constraints
 1. Cost of the robot should be within Rs.3000
@@ -60,7 +61,7 @@ Design a smart rope walking robot,which should be compact,move fast as possible,
 6. The robot should notify the user through smart control
 
 # Problem Definition Version 1.2
-Design a smart rope walking robot,which should be compact,move fast as possible,safe to use,should be of light weight and user friendly.The cost of the robot should be within 3000,it should carry a minimum load of 50 gms and should work for minimum of 3 hours at a time.The robot should be of the dimensions 4"*6"*4",it should walk through out distance of the rope to and fro and it should sense the obstacles and notify user through smart control.
+Design a smart rope walking robot,which should be compact,move fast as possible,safe to use,should be of light weight .The cost of the robot should be within 3000,it should carry a minimum load of 50 gms and should work for minimum of 3 hours at a time.The robot should be of the dimensions 4"*6"*4",it should walk through out distance of the rope to and fro and it should sense the obstacles and notify user through smart control.
 
 # 1.3 Functions
 1. The robot should sense the load,pick the load and place it in the destination
