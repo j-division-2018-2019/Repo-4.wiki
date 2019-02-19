@@ -76,5 +76,5 @@
 |3.|Accepting signal|Bluetooth|Wi-fi|Arduino|          |
 |4.|Picking and Placing|Robotic gripper|Hook|       |
 |5.|Controlling|Mobile|Laptop|Remote|
-|6.|Mechanism used|Gear mechanism|Piston mechanism|Belt drive mechanism|Arm mechanism|
+|6.|Mechanism used|Gear mechanism|Piston mechanism|Sliding mechanism|Wheel mechanism|
 |7.|Indication for process completion|LED|Buzzer|Vibrate|
