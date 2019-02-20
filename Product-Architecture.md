@@ -29,3 +29,8 @@
 The best concept selected is
 
 
+## Justifications
+|Design Idea No.|Objective|Score|Justification|
+|-|-|-|-|
+
+
