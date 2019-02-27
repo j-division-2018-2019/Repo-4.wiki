@@ -57,3 +57,7 @@ The best concept selected is Design idea 3.
 |2|Carrying Unit|
 |3|Detecting and Placing Unit|
 
+## Sub System 1
+
+||Sub System 2|Sub System 3|Sub System 4|
+|-|-|-|-|
