@@ -62,9 +62,9 @@ The best concept selected is Design idea 3.
 ||Sub System 2|Sub System 3|
 |-|-|-|
 |Energy Interaction|1 |0| 
-|Data Interaction| | | 
-|Material Interaction| | | 
-|Spatial Interaction| | | 
+|Data Interaction|1|1| 
+|Material Interaction|1|0| 
+|Spatial Interaction|0|0| 
 
 Explanation:
 
