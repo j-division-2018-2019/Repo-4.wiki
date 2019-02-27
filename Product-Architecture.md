@@ -61,13 +61,14 @@ The best concept selected is Design idea 3.
 
 ||Sub System 2|Sub System 3|
 |-|-|-|
-|Energy Interaction|1|0| 
+|Energy Interaction|0|0| 
 |Data Interaction|1|1| 
-|Material Interaction|1|0| 
+|Material Interaction|0|0| 
 |Spatial Interaction|0|0| 
 
-Explanation:
-
+Explanation: Input Unit, Carrying Unit and Detection & Placing Unit. We see the following information:
+     1.Data flows (i.e., user input for load detection) from Input Unit to Carrying Unit. 
+     2.Data flows (i.e., user input for detection and placing) from Input Unit to Detection & Placing Unit.
 ## Sub System 2
 
 ||Sub System 1|Sub System 3|
