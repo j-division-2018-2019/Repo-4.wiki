@@ -72,10 +72,10 @@ Explanation:
 
 ||Sub System 1|Sub System 3|
 |-|-|-|
-|Energy Interaction|1|| 
-|Data Interaction|1|| 
-|Material Interaction|1|| 
-|Spatial Interaction|0|| 
+|Energy Interaction|1|1| 
+|Data Interaction|1|1| 
+|Material Interaction|1|1| 
+|Spatial Interaction|0|0| 
 
 Explanation:
 
@@ -83,10 +83,10 @@ Explanation:
 
 ||Sub System 1|Sub System 2|
 |-|-|-|
-|Energy Interaction| | | 
-|Data Interaction| | | 
-|Material Interaction| | | 
-|Spatial Interaction| | | 
+|Energy Interaction|0|1| 
+|Data Interaction|1|1| 
+|Material Interaction|0|1| 
+|Spatial Interaction|0|0| 
 
 Explanation:
 
