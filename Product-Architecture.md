@@ -77,26 +77,31 @@ Explanation: Input Unit, Carrying Unit and Detection & Placing Unit. We see the 
 ||Sub System 1|Sub System 3|
 |-|-|-|
 |Energy Interaction|0|0| 
-|Data Interaction|1|1| 
-|Material Interaction|1|1| 
-|Spatial Interaction|0|0| 
+|Data Interaction|1|0| 
+|Material Interaction|0|0| 
+|Spatial Interaction|0|1| 
 
 Explanation: Input Unit, Carrying Unit and Detection & Placing Unit. We see the following information:
 
+1.Data flows (i.e., output of payload) from Carrying Unit to Input. 
 
-
-
+2.Both Carrying and Detection Unit are inter-connected hence Spatial interaction is observed (i.e., ) from Input Unit to Detection & Placing Unit.
 
 ## Sub System 3
 
 ||Sub System 1|Sub System 2|
 |-|-|-|
-|Energy Interaction|0|1| 
-|Data Interaction|1|1| 
-|Material Interaction|0|1| 
-|Spatial Interaction|0|0| 
+|Energy Interaction|0|0| 
+|Data Interaction|1|0| 
+|Material Interaction|0|0| 
+|Spatial Interaction|0|1| 
 
-Explanation:
+Explanation: Input Unit, Carrying Unit and Detection & Placing Unit. We see the following information:
+
+1.Data flows (i.e., corresponding output for detecting obstacle and placing payload) from Detection Unit to User Input. 
+
+2.Both Detection and Carrying Unit are inter-connected hence Spatial interaction is observed.
+
 
 
 
