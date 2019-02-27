@@ -59,34 +59,34 @@ The best concept selected is Design idea 3.
 
 ## Sub System 1
 
-||Sub System 2|Sub System 3|Sub System 4|
-|-|-|-|-|
-|Energy Interaction| | | |
-|Data Interaction| | | |
-|Material Interaction| | | |
-|Spatial Interaction| | | |
+||Sub System 2|Sub System 3|
+|-|-|-|
+|Energy Interaction|1 |0| 
+|Data Interaction| | | 
+|Material Interaction| | | 
+|Spatial Interaction| | | 
 
 Explanation:
 
 ## Sub System 2
 
-||Sub System 1|Sub System 3|Sub System 4|
-|-|-|-|-|
-|Energy Interaction| | | |
-|Data Interaction| | | |
-|Material Interaction| | | |
-|Spatial Interaction| | | |
+||Sub System 1|Sub System 3|
+|-|-|-|
+|Energy Interaction| | | 
+|Data Interaction| | | 
+|Material Interaction| | | 
+|Spatial Interaction| | | 
 
 Explanation:
 
 ## Sub System 3
 
-||Sub System 1|Sub System 2|Sub System 4|
-|-|-|-|-|
-|Energy Interaction| | | |
-|Data Interaction| | | |
-|Material Interaction| | | |
-|Spatial Interaction| | | |
+||Sub System 1|Sub System 2|
+|-|-|-|
+|Energy Interaction| | | 
+|Data Interaction| | | 
+|Material Interaction| | | 
+|Spatial Interaction| | | 
 
 Explanation:
 
