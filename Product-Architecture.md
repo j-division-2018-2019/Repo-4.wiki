@@ -36,7 +36,7 @@ The best concept selected is Design idea 3.
 | |Light Weight|0|Datum|
 | |Speed|0|Datum|
 | |Safety|0|Datum|
-|2|Compact|+1|Is small is size compared to datum.| 
+|2|Compact|+1|Is small in size as compared to datum.| 
 | |Light Weight|+1|Easy to carry.|
 | |Speed|-1|Due to friction, speed varies accordingly.|
 | |Safety|-1|Not user-friendly.|
@@ -48,3 +48,8 @@ The best concept selected is Design idea 3.
 | |Light Weight|-1|Heavy to carry as compared to datum.|
 | |Speed|+2|Distance covered in scissor mechanism increases the speed.|
 | |Safety|-1|Not user-friendly.|
+
+Identified Sub Systems list:
+|Sl No.|Sub System Name|
+|-|-
+
