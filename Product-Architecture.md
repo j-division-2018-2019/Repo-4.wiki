@@ -9,28 +9,42 @@
 
 |Objectives|Weightage|
 |-|-|
-|Compact| |
-|Light Weight| |
-|Speed| |
-|Safety| |
+|Compact|9|
+|Light Weight|7|
+|Speed|6|
+|Safety|4|
 
 # PUGH Chart
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |-|-|-|-|-|-|
-|Compact||||||
-|Light Weight||||||
-|Speed||||||
-|Safety|||||
-|+ Score||||||
-|- Score||||||
-|Total||||||
+|Compact|9|Datum|+|0|-|
+|Light Weight|7|Datum|+|++|-|
+|Speed|5|Datum|-|+|++|
+|Safety|4|Datum|-|+|-|
+|+ Score||0|16|24|12|
+|- Score||0|-10|0|-20|
+|Total||0|6|24|-8|
 
-The best concept selected is
+The best concept selected is Design idea 3.
 
 
-## Justifications
+## Justifications 
 |Design Idea No.|Objective|Score|Justification|
 |-|-|-|-|
-
-
+|1|Compact|0|Datum| 
+| |Light Weight|0|Datum|
+| |Speed|0|Datum|
+| |Safety|0|Datum|
+|2|Compact|+1|Is small is size compared to datum.| 
+| |Light Weight|+1|Easy to carry.|
+| |Speed|-1|Due to friction, speed varies accordingly.|
+| |Safety|-1|Not user-friendly.|
+|3|Compact|0|It is comparable.| 
+| |Light Weight|+2|Easy to carry and to handle the machine.|
+| |Speed|+1|Distance covered through clamps increases the speed.|
+| |Safety|+1|It is user-friendly.|
+|4|Compact|-1|Differs in size as compared to datum.| 
+| |Light Weight|-1|Heavy to carry as compared to datum.|
+| |Speed|+2|Distance covered in scissor mechanism increases the speed.|
+| |Safety|-1|Not user-friendly.|
