@@ -68,9 +68,9 @@ The best concept selected is Design idea 3.
 
 Explanation: Input Unit, Carrying Unit and Detection & Placing Unit. We see the following information:
 
-     1.Data flows (i.e., user input for load detection) from Input Unit to Carrying Unit. 
+1.Data flows (i.e., user input for load detection) from Input Unit to Carrying Unit. 
+2.Data flows (i.e., user input for detection and placing) from Input Unit to Detection & Placing Unit.
 
-     2.Data flows (i.e., user input for detection and placing) from Input Unit to Detection & Placing Unit.
 ## Sub System 2
 
 ||Sub System 1|Sub System 3|
