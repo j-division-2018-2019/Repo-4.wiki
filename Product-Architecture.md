@@ -49,7 +49,11 @@ The best concept selected is Design idea 3.
 | |Speed|+2|Distance covered in scissor mechanism increases the speed.|
 | |Safety|-1|Not user-friendly.|
 
-Identified Sub Systems list:
+# Identified Sub Systems list: 
+
 |Sl No.|Sub System Name|
 |-|-|
+|1|Input Unit|
+|2|Carrying Unit|
+|3|Detecting and Placing Unit|
 
