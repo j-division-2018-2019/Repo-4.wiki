@@ -14,6 +14,11 @@
 |Speed|6|
 |Safety|4|
 
+# Sub Systems
+
+![subsystem](https://user-images.githubusercontent.com/47101262/53565512-b54b3100-3b7f-11e9-8a29-0c34ec28b932.PNG)
+
+
 # PUGH Chart
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
