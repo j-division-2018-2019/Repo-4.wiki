@@ -56,11 +56,11 @@ The best concept selected is Design idea 3.
 
 # Identified Sub Systems list: 
 
-|Sl No.|Sub System Name|
-|-|-|
-|1|User Interface Unit|
-|2|Moving Unit|
-|3|Load Carrying Unit|
+|Sl No.|Sub System Name|Owners|
+|-|-|-|
+|1|User Interface Unit||
+|2|Moving Unit||
+|3|Load Carrying Unit||
 
 ## Sub System 1
 
