@@ -59,9 +59,9 @@ The best concept selected is Design idea 3.
 
 |Sl No.|Sub System Name|
 |-|-|
-|1|Input Unit|
-|2|Carrying Unit|
-|3|Detecting and Placing Unit|
+|1|User Interface Unit|
+|2|Moving Unit|
+|3|Load Carrying Unit|
 
 ## Sub System 1
 
@@ -72,11 +72,11 @@ The best concept selected is Design idea 3.
 |Material Interaction|0|0| 
 |Spatial Interaction|0|0| 
 
-Explanation: Between Input Unit, Carrying Unit and Detection & Placing Unit, we see the following observations:
+Explanation: Between User Interface Unit,Moving Unit and Load carying Unit,we see the following observations:
 
-1.Data flows (i.e., user input for load detection) from Input Unit to Carrying Unit. 
+1.Data flows (i.e., user input for movement) from User Interface Unit to Moving Unit. 
 
-2.Data flows (i.e., user input for detection and placing) from Input Unit to Detection & Placing Unit.
+2.Data flows (i.e., user input for picking and unpicking load) from User Interface Unit Load Carrying Unit.
 
 ## Sub System 2
 
@@ -87,11 +87,11 @@ Explanation: Between Input Unit, Carrying Unit and Detection & Placing Unit, we 
 |Material Interaction|0|0| 
 |Spatial Interaction|0|1| 
 
-Explanation:Between Input Unit, Carrying Unit and Detection & Placing Unit, we see the following observations:
+Explanation:Between User Interface Unit,Moving Unit and Load carying Unit,we see the following observations:
  
-1.Data flows (i.e., output of payload) from Carrying Unit to Input unit. 
+1.Data flows (i.e,movement and detecting obstacle) from Moving Unit to User Interface unit. 
 
-2.Both Carrying and Detection Unit are inter-connected hence Spatial interaction is observed (i.e., ) from carrying Unit to Detection & Placing Unit.
+2.Both Moving and Load Carrying Unit are inter-connected hence Spatial interaction is observed (i.e., ) from Moving Unit to Load Carrying Unit.
 
 ## Sub System 3
 
@@ -102,11 +102,11 @@ Explanation:Between Input Unit, Carrying Unit and Detection & Placing Unit, we s
 |Material Interaction|0|0| 
 |Spatial Interaction|0|1| 
 
-Explanation:Between Input Unit, Carrying Unit and Detection & Placing Unit, we see the following observations:
- 
-1.Data flows (i.e., corresponding output for detecting obstacle and placing payload) from Detection Unit to Input unit. 
+Explanation:Between User Interface Unit,Moving Unit and Load carying Unit,we see the following observations:
 
-2.Both Detection and Carrying Unit are inter-connected hence Spatial interaction is observed.
+1.Data flows (i.e,information of picking and unpicking of load) from Load Carrying unit to User Interface unit. 
+
+2.Both Load Carrying unit and Moving Unit are inter-connected hence Spatial interaction is observed.
 
 
 
