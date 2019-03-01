@@ -51,8 +51,7 @@ The best concept selected is Design idea 3.
 
 # Sub Systems
 
-![subsystem](https://user-images.githubusercontent.com/47101262/53565512-b54b3100-3b7f-11e9-8a29-0c34ec28b932.PNG)
-
+![subsystem1](https://user-images.githubusercontent.com/47101262/53620651-b761ce00-3c19-11e9-9eda-71edc1ef6f1d.PNG)
 
 
 # Identified Sub Systems list: 
