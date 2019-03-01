@@ -58,7 +58,7 @@ The best concept selected is Design idea 3.
 
 |Sl No.|Sub System Name|Owners|
 |-|-|-|
-|1|User Interface Unit|Nazmeen Maldar|
+|1|User Interface Unit|Naazmin Maldar|
 |2|Moving Unit|Adarsh Nara|
 |3|Load Carrying Unit|Goutam Pujar|
 
