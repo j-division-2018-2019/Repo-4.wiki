@@ -16,7 +16,7 @@ https://youtu.be/LDC5t2SaqJ8
  
 ## 1)Piston mechanism based rope walking robot:-
 
-https://youtu.be/t71fKz9pRvA
+
 
 
 ![capture](https://user-images.githubusercontent.com/47101262/52395228-512ed300-2ad3-11e9-8198-40a9009bba32.PNG)
