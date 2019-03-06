@@ -9,7 +9,6 @@ This robot is playing an important role to transfer the materialistic load from 
 
 ## ROPE CLIMBING ROBOT
 
-https://youtu.be/LDC5t2SaqJ8
 
 
 # SOME EXISTING SOLUTIONS TO OUR PROJECT
