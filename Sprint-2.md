@@ -1,9 +1,9 @@
 # Planning:
 ## Electronic circuit diagram:
 ![capture 12](https://user-images.githubusercontent.com/47116103/57272620-11678f80-70b2-11e9-8b79-1e950f9da304.PNG)
-## Bill of materials:
-## Flow chart:
-## 3D Modelling:
+# Bill of materials:
+# Flow chart:
+# 3D Modelling:
 ## Building phase:
 
 1.The rope walking bot is made using the gear mechanism.based on the required gear ratio the bot moves in the direction specified by the user.
