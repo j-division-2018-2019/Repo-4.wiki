@@ -7,6 +7,8 @@
 
 # Flow chart:
 
+![capture 4](https://user-images.githubusercontent.com/47116103/57317695-54f3e500-7116-11e9-92f5-907db29747e1.PNG)
+
 # App image:
 
 ![mit](https://user-images.githubusercontent.com/47116103/57318389-e1eb6e00-7117-11e9-88ff-9397658b10c4.PNG)
