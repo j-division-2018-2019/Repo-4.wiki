@@ -3,6 +3,9 @@
 ![capture 12](https://user-images.githubusercontent.com/47116103/57272620-11678f80-70b2-11e9-8b79-1e950f9da304.PNG)
 # Bill of materials:
 # Flow chart:
+
+![capture 5](https://user-images.githubusercontent.com/47116103/57317886-c2077a80-7116-11e9-9187-5d638953cb00.PNG)
+
 # 3D Modelling:
 ## Building phase:
 
