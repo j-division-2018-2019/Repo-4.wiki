@@ -1,0 +1,2 @@
+# Planning:
+## Electronic circuit diagram:
