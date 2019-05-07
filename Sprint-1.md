@@ -13,6 +13,9 @@
 
 ![mit](https://user-images.githubusercontent.com/47116103/57318389-e1eb6e00-7117-11e9-88ff-9397658b10c4.PNG)
 
+![mit2](https://user-images.githubusercontent.com/47116103/57319471-45769b00-711a-11e9-8440-5095e090e90f.PNG)
+
+
 
 
 
