@@ -15,3 +15,6 @@
 ![capture 5](https://user-images.githubusercontent.com/47116103/57317886-c2077a80-7116-11e9-9187-5d638953cb00.PNG)
 
 ## Load carrying unit:
+
+![capture 6](https://user-images.githubusercontent.com/47116103/57318030-0a269d00-7117-11e9-9d10-1d5203a6f1bc.PNG)
+
