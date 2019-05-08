@@ -19,3 +19,8 @@
 
 ![capture 6](https://user-images.githubusercontent.com/47116103/57318030-0a269d00-7117-11e9-9d10-1d5203a6f1bc.PNG)
 
+# Circuit diagram of each subsystem:
+## User interface unit:
+
+## Moving unit:
+## Load carrying unit:
