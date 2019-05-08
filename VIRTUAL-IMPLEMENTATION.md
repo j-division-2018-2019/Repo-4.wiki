@@ -30,5 +30,7 @@
 
 ## Load carrying unit:
 
+![Capture](https://user-images.githubusercontent.com/47116103/57006330-6d876b00-6bfd-11e9-91f1-894defe42b5d.PNG)
+
 
 
