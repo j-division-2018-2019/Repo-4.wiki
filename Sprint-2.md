@@ -15,7 +15,7 @@
 |8|Washer|4mm|20|
 |9|Acrylic washer|6mm|20|
 |10|Aluminium rod|6mm|2*15cm,2*20cm|
-|11|Nylon pipe|6mm|10cm|
+|11|Nylon pipe|6mm|10cm
 |12|Nylon pipe|8mm|10cm*2|
 |13|Nylon rod|8mm|2.5cm*4|
 |14|Bolt|4mm diameter,35mm length|2|
@@ -29,7 +29,10 @@
 
 
 
+## Program:
 
+![cod2](https://user-images.githubusercontent.com/47116103/57350034-214aa680-717a-11e9-9aac-069df79dad59.PNG)
+![cod3](https://user-images.githubusercontent.com/47116103/57350045-27408780-717a-11e9-9b56-0296331b87bd.PNG)
 
 # Flow chart:
 
