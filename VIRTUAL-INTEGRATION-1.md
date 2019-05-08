@@ -32,4 +32,10 @@
 |21|Jumper cables| Male to male|5|
 |22|Jumper cables| Female to female|3|
 |23|2 way tape|-|15cm|
-
+|24|Acrylic sheet|4mm|10cm*1.5cm(4)|
+|25|Acrylic sheet|4mm|20cm*2cm(4)|
+|26|Foam sheet|10mm|14cm*14cm|
+|27|Bolt|2mm,25mm length|8|
+|28|Nuts|2mm|15|
+|29|Aluminium rod|6mm|15cm*1|
+|30|Servo motor| SG-90|1|
