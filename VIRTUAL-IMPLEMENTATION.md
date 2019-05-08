@@ -84,3 +84,6 @@
 |5|Nuts|2mm|15|
 |6|Aluminium rod|6mm|15cm*1|
 |7|Servo motor| SG-90|1|
+
+## image:
+![l](https://user-images.githubusercontent.com/47116103/57356951-5d3c3680-718f-11e9-8b15-aa2d589e0760.PNG)
