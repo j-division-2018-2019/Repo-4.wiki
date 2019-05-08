@@ -6,6 +6,10 @@
 
 ## Load carrying unit:
 
+![f1](https://user-images.githubusercontent.com/47116103/57349805-1f341800-7179-11e9-93c2-d7c555882263.PNG)
+
+
+
 # **FLOW CHART:**
 ## User interface unit:
 
