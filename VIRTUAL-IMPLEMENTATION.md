@@ -2,6 +2,8 @@
 
 ## Moving unit:
 
+![capture0](https://user-images.githubusercontent.com/47116103/57348305-35d77080-7173-11e9-93f4-50b540fd0289.PNG)
+
 ## Load carrying unit:
 
 # **BILL OF MATERIALS OF ALL THE SUBSYSTEMS:**
