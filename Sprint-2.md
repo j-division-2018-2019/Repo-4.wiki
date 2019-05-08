@@ -39,6 +39,9 @@
 ![capture 5](https://user-images.githubusercontent.com/47116103/57317886-c2077a80-7116-11e9-9187-5d638953cb00.PNG)
 
 # 3D Modelling:
+
+![capture0](https://user-images.githubusercontent.com/47116103/57348305-35d77080-7173-11e9-93f4-50b540fd0289.PNG)
+
 ## Building phase:
 
 1.The rope walking bot is made using the gear mechanism.based on the required gear ratio the bot moves in the direction specified by the user.
