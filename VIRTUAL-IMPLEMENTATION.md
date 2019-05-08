@@ -6,8 +6,6 @@
 
 ## Load carrying unit:
 
-# **BILL OF MATERIALS OF ALL THE SUBSYSTEMS:**
-
 # **FLOW CHART:**
 ## User interface unit:
 
@@ -34,5 +32,11 @@
 
 ![Capture](https://user-images.githubusercontent.com/47116103/57006330-6d876b00-6bfd-11e9-91f1-894defe42b5d.PNG)
 
+# **BILL OF MATERIALS OF ALL THE SUBSYSTEMS:**
+## User interface unit:
+
+## Moving unit:
+
+## Load carrying unit:
 
 
