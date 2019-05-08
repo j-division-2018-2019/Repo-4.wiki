@@ -3,9 +3,10 @@
 ![capture 12](https://user-images.githubusercontent.com/47116103/57272620-11678f80-70b2-11e9-8b79-1e950f9da304.PNG)
 # Bill of materials:
 
-|-|-|-|-|-|-|
-
-|Sl. No| Part name | Material used| Quantity| Fabrication|
+|Sl. No| Name |Specification|Quantity| 
+|-|-|-|-|
+|1|Acrylic sheet|4 mm|20cm *10cm|
+|2|Acrylic sheet
 
 
 # Flow chart:
