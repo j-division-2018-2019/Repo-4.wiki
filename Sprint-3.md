@@ -11,6 +11,9 @@
 
 # 3D Modelling:
 
+![f1](https://user-images.githubusercontent.com/47116103/57349805-1f341800-7179-11e9-93c2-d7c555882263.PNG)
+
+
 ## Building Phase:
 
 1.Using autodesk inventor we have created and cut the specific dimensions of our gripper using laser cutting machine.
