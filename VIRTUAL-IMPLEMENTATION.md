@@ -75,4 +75,10 @@
 
 ## Load carrying unit:
 
-
+|1|Acrylic sheet|4mm|10cm*1.5cm(4)|
+|2|Acrylic sheet|4mm|20cm*2cm(4)|
+|3|Foam sheet|10mm|14cm*14cm|
+|4|Bolt|2mm,25mm length|8|
+|5|Nuts|2mm|15|
+|6|Aluminium rod|6mm|15cm|
+|7|Servo motor| SG-90|1|
