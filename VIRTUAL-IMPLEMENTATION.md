@@ -38,6 +38,12 @@
 
 # **BILL OF MATERIALS OF ALL THE SUBSYSTEMS:**
 ## User interface unit:
+# Bill of materials:
+
+|Sl. No | Name| Specification| Quantity|
+|-|-|-|-|
+|1|Bluetooth module| HC-05|1|
+|2|Jumper cables| Male to female|4|
 
 ## Moving unit:
 
